@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Advanced API Demo</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Advanced API Demo</h1>
+
+      <div id="user-info" class="user-info">
+        Experience secure OAuth and robust API integration.
+      </div>
+
+      <div class="actions">
+        <a href="/auth/google" id="login-btn" class="btn">Login with Google</a>
+        <button id="fetch-btn" class="btn">Fetch External Data</button>
+      </div>
+
+      <div id="status-message" class="status-message"></div>
+
+      <div id="results">
+        <!-- Data will appear here -->
+        <p style="margin-top: 40px; color: #64748b">
+          Click "Fetch External Data" to test the API.
+        </p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
